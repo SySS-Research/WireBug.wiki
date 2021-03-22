@@ -17,3 +17,5 @@ For installation, use the setup.py script:
 Download and configure the SRTP library:
 
 `./configure.sh`
+
+Thats it! Now you can use WireBug for VoIP security analyses.
