@@ -14,3 +14,6 @@ For installation, use the setup.py script:
 
 `pip3 install .`
 
+Download and configure the SRTP library:
+
+`./configure.sh`
