@@ -40,9 +40,9 @@ Take a close look at the output of SIPDiscover. In addition to information leaks
 **Interesting** **Response-Lines:**
 * "SIP/2.0 100 Trying": The SIP service is trying to handle your request. You should have a look to later responses.
 * "SIP/2.0 200 OK": Depending on the request, this status code may mean that there is a security risk. Related requests are: INVITE, REGISTER, BYE, UPDATE and SUBSCRIBE
-* "SIP/2.0 180 Ringing", "SIP/2.0 181 Call Is Being Forwarded", "SIP/2.0 182 Queued" and "SIP/2.0 183 Session Progress": This status code may mean that there is a security risk. Related requests are: INVITE, BYE, UPDATE and SUBSCRIBE
+* "SIP/2.0 180 Ringing", "SIP/2.0 181 Call Is Being Forwarded", "SIP/2.0 182 Queued" and "SIP/2.0 183 Session Progress": These status codes may mean that there is a security risk. Related requests are: INVITE, BYE, UPDATE and SUBSCRIBE
 * "SIP/2.0 407 Proxy Authentication Required" and "SIP/2.0 401 Unauthorized": This means there is a potential vulnerability for online password brute-force attacks
 
 **Reason-Header:**
 
-If you see "Reason:" in the output, the SIP service responds with a error reason. Check if there are any interesting information in there
+If you see "Reason:" in the output, the SIP service responds with a error reason. Check if there is any interesting information in there
