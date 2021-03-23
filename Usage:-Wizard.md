@@ -28,5 +28,5 @@ Enter the source ip address: 192.168.122.1
 Enter the SIP domain: 192.168.122.153
 Enter the SIP username: 100
 
-_module output here_
+... module output here ...
 ```
